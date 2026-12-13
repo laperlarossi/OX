@@ -98,6 +98,12 @@ DOMAIN-SUFFIX,sofi.com
 # Marcus by Goldman Sachs
 DOMAIN-SUFFIX,marcus.com
 
+# Ibkr
+DOMAIN-SUFFIX,ibllc.com
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,schwab.com
+
 # Schwab
 DOMAIN-SUFFIX,schwab.com
 
