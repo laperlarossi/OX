@@ -131,3 +131,6 @@ DOMAIN-SUFFIX,annualcreditreport.com
 # Credit scores and monitoring
 DOMAIN-SUFFIX,creditkarma.com
 DOMAIN-SUFFIX,myfico.com
+
+# tello
+DOMAIN-SUFFIX,tello.com
