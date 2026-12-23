@@ -25,3 +25,11 @@ DOMAIN-SUFFIX,apple.news
 
 # > Apple Maps
 PROCESS-NAME,com.apple.geod
+
+# iCloud Private Relay
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN,mask.apple-dns.net
+DOMAIN,doh.dns.apple.com
